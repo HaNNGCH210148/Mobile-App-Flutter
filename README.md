@@ -1,16 +1,10 @@
-# hike_1786_flutter
+Cross-Platform Mobile Application – Flutter & SQLite (Personal Project)
 
-A new Flutter project.
+A cross-platform mobile application developed using Flutter (Dart), with SQLite for local data storage.
+The app supports full CRUD operations, offline usage, and smooth navigation across multiple screens on both Android and iOS.
 
-## Getting Started
+This project demonstrates skills in cross-platform development, widget-based UI design, state management, and SQLite database integration.
+Built as a personal learning project and portfolio showcase.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Technologies: Flutter, Dart, SQLite
+Platform: Android 
